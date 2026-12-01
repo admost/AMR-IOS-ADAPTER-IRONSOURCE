@@ -3,6 +3,10 @@
 Changelog for AMRAdapterIronsource. 
 IronSourceSDK [changelog](https://developers.is.com/ironsource-mobile/ios/sdk-change-log)
 
+## [9.8.0] - 2026-12-01
+### Updated
+- Official release for IronSourceSDK 9.8.0.0
+
 ## [9.7.0] - 2026-10-27
 ### Updated
 - Official release for IronSourceSDK 9.7.0.0

@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/admost/AMR-IOS-SDK.git", from: "1.5.84"),
-        .package(url: "https://github.com/ironsource-mobile/Unity-Mediation-iAds-Swift-Package.git", from: "9.7.0")
+        .package(url: "https://github.com/ironsource-mobile/Unity-Mediation-iAds-Swift-Package.git", from: "9.8.0")
     ],
     targets: [
         .target(
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AMRAdapterIronsourceLib",
-            url: "https://github.com/admost/AMR-IOS-ADAPTER-IRONSOURCE/releases/download/9.7.0/AMRAdapterIronsource.xcframework.zip",
-            checksum: "e5e6ea204577688813ade78a3909e190b7e5f9ad7b8292676f7ebb5232f82143"
+            url: "https://github.com/admost/AMR-IOS-ADAPTER-IRONSOURCE/releases/download/9.8.0/AMRAdapterIronsource.xcframework.zip",
+            checksum: "a637c944815e78f6ecbc94caf34302c45754a742f6f777601b6e1ff0b8d9bd97"
         )
     ]
 )
